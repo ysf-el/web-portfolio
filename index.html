@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Youssef Eleyouta — Portfolio</title>
+  <style>
+    :root{--bg:#0b0f14;--card:#121826;--text:#e6edf3;--muted:#9fb3c8;--accent:#5b9cf3;}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;
+      background:linear-gradient(120deg,#0b0f14,#0a1220);
+      color:var(--text)}
+    header{max-width:960px;margin:40px auto;padding:0 16px}
+    .card{background:var(--card);border-radius:16px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    h1{margin:0 0 12px;font-size:2rem}
+    p{color:var(--muted)}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:16px}
+    .btn{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--accent);color:#08121f;text-decoration:none;font-weight:600}
+    footer{max-width:960px;margin:24px auto 48px;padding:0 16px;color:var(--muted)}
+    a{color:var(--accent)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="card">
+      <h1>Youssef Eleyouta</h1>
+      <p>Junior Digital Media & Web Specialist — building web apps & AI-powered tools.</p>
+      <a class="btn" href="mailto:ysf.el7711@gmail.com">Contact me</a>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AI Agent Starter</h3>
+        <p>Skeleton for simple tool-using agents. Includes prompt, memory stub, and tool interface.</p>
+        <a href="#" class="btn">View code</a>
+      </div>
+      <div class="card">
+        <h3>Web Scraper</h3>
+        <p>BeautifulSoup scraper for quotes.toscrape.com with CSV export.</p>
+        <a href="#" class="btn">View code</a>
+      </div>
+      <div class="card">
+        <h3>Python Utils</h3>
+        <p>Everyday scripts: csv-to-json, image renamer, URL status checker.</p>
+        <a href="#" class="btn">View code</a>
+      </div>
+    </div>
+  </header>
+  <footer>© <span id="y"></span> Youssef Eleyouta</footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

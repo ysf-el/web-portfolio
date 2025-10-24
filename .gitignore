@@ -1,0 +1,15 @@
+# General
+.DS_Store
+.env
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python venvs
+.venv/
+venv/
